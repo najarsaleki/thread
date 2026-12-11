@@ -9,3 +9,4 @@ export * from "./melt";
 export * from "./profit";
 export * from "./balance";
 export * from "./settings";
+export * from "./phone";
